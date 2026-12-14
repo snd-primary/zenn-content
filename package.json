@@ -1,0 +1,25 @@
+{
+  "name": "zenn-content",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "preview": "zenn preview",
+    "new": "zenn new:article",
+    "list": "zenn list:articles"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/snd-primary/zenn-content.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/snd-primary/zenn-content/issues"
+  },
+  "homepage": "https://github.com/snd-primary/zenn-content#readme",
+  "dependencies": {
+    "zenn-cli": "^0.5.20"
+  },
+  "private": true
+}
